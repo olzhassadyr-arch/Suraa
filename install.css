@@ -1,0 +1,12 @@
+#inst{position:fixed;inset:0;z-index:100;background:var(--bg);overflow:auto;padding:calc(28px + env(safe-area-inset-top,0px)) 24px calc(28px + env(safe-area-inset-bottom,0px));display:grid;align-content:safe center;justify-content:center}
+#inst>div{max-width:420px;display:grid;gap:16px}
+#inst img{width:76px;height:76px;border-radius:17px;border:1px solid var(--rule)}
+#inst h1{font-size:28px;line-height:1.1;letter-spacing:-.02em}
+#inst p{color:var(--dim);font-size:16px;line-height:1.5}
+#inst ol{margin:0;padding:0;list-style:none;display:grid;gap:10px;counter-reset:n}
+#inst li{counter-increment:n;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:center;background:var(--pane);border:1px solid var(--rule);border-radius:14px;padding:13px 14px;font-size:16px;line-height:1.4}
+#inst li::before{content:counter(n);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--go);color:#fff;font-weight:600}
+#inst li svg{width:20px;height:20px;vertical-align:-4px;fill:none;stroke:#7db1ff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#inst .now{min-height:50px;border-radius:14px;background:var(--go);color:#fff;font-weight:600;font-size:17px;text-align:center}
+#inst .skip{min-height:44px;color:var(--dim);text-align:center;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+#inst .lg{display:flex;gap:6px}#inst .lg button{min-height:44px;padding:0 12px;border-radius:10px;color:var(--dim);font-size:14px}#inst .lg [aria-pressed=true]{background:var(--up);color:var(--ink)}
